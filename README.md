@@ -1,10 +1,16 @@
-# Cadence — Downloads
+# Cadence
 
-Cadence is a macOS app for authoring and delivering courses: the term
-operating calendar, the grading queue, and AI-assisted course authoring —
-running on your own machine.
+Cadence is a macOS app for authoring and delivering courses: the term operating
+calendar, the grading queue, and AI-assisted course authoring — running on your
+own machine.
 
-**→ [Download the latest version](https://github.com/Lypza/cadence-releases/releases/latest)**
+## Limited release
+
+Cadence is currently in limited release. Access is granted by request.
+
+**→ Request access at [lypza.com/cadence](https://lypza.com/cadence)**
+
+You'll receive a reply with a time-limited download link.
 
 ## Requirements
 
@@ -13,7 +19,7 @@ running on your own machine.
 
 ## Installing
 
-1. Open the downloaded `.dmg` and drag **Cadence** into your Applications folder.
+1. Open the `.dmg` and drag **Cadence** into your Applications folder.
 2. Right-click Cadence in Applications → **Open**, then **Open** again in the dialog.
    (This build is not signed with an Apple Developer ID, so macOS asks once.)
 3. Open **Settings** and choose a model — paste a cloud API key, or point Cadence
@@ -27,4 +33,4 @@ locally. With a local model, generation runs entirely offline.
 
 ---
 
-This repository hosts release binaries only. Cadence is a product of Lypza LLC.
+Cadence is a product of Lypza LLC.
